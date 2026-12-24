@@ -1,0 +1,349 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "adfsedeeproject"
+		},
+		"AzureDataLakeStorage2_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorage2'"
+		},
+		"DS_PARQUETCOPY_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'DS_PARQUETCOPY'"
+		},
+		"DS_SQLSERVER_TBLKUP_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'DS_SQLSERVER_TBLKUP'"
+		},
+		"LS_LKUP_MAX_VALUE_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_LKUP_MAX_VALUE'"
+		},
+		"LS_LOOKUP_MAX_VALUE_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_LOOKUP_MAX_VALUE'"
+		},
+		"LS_ONEPREM_SQL_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_ONEPREM_SQL'"
+		},
+		"LS_Parquet_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_Parquet'"
+		},
+		"LS_SQLSERVERLOOKUPTB_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_SQLSERVERLOOKUPTB'"
+		},
+		"LS_SQL_COPY_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_SQL_COPY'"
+		},
+		"LS_copy_Parquet1_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_copy_Parquet1'"
+		},
+		"SP_UPD_WATERMARK_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'SP_UPD_WATERMARK'"
+		},
+		"lS_Parent_sqlserver_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'lS_Parent_sqlserver'"
+		},
+		"AzureDataLakeStorage2_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlssedeeproject.dfs.core.windows.net/"
+		},
+		"DS_PARQUETCOPY_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlssedeeproject.dfs.core.windows.net/"
+		},
+		"DS_SQLSERVER_TBLKUP_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"DS_SQLSERVER_TBLKUP_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "sqlmigration"
+		},
+		"DS_SQLSERVER_TBLKUP_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Saratd"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "sqlmigration"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Saratd"
+		},
+		"LS_LOOKUP_MAX_VALUE_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"LS_LOOKUP_MAX_VALUE_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "sqlmigration"
+		},
+		"LS_LOOKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Saratd"
+		},
+		"LS_ONEPREM_SQL_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"LS_ONEPREM_SQL_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "sqlmigration"
+		},
+		"LS_ONEPREM_SQL_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Saratd"
+		},
+		"LS_Parquet_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlssedeeproject.dfs.core.windows.net/"
+		},
+		"LS_SQLSERVERLOOKUPTB_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"LS_SQLSERVERLOOKUPTB_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "sqlmigration"
+		},
+		"LS_SQLSERVERLOOKUPTB_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Saratd"
+		},
+		"LS_SQL_COPY_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"LS_SQL_COPY_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "sqlmigration"
+		},
+		"LS_SQL_COPY_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Saratd"
+		},
+		"LS_copy_Parquet1_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlssedeeproject.dfs.core.windows.net/"
+		},
+		"SP_UPD_WATERMARK_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"SP_UPD_WATERMARK_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "sqlmigration"
+		},
+		"SP_UPD_WATERMARK_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Saratd"
+		},
+		"lS_Parent_sqlserver_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"lS_Parent_sqlserver_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "sqlmigration"
+		},
+		"lS_Parent_sqlserver_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Saratd"
+		},
+		"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+			"type": "string",
+			"defaultValue": "/subscriptions/72127531-5ad1-4c22-a61c-1dec4374096c/resourcegroups/rgissuproject/providers/Microsoft.DataFactory/factories/adfissuproject/integrationruntimes/integrationRuntime1"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "adfsedeeproject_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"AzureDataLakeStorage2_accountKey": {
+						"value": "[parameters('AzureDataLakeStorage2_accountKey')]"
+					},
+					"DS_PARQUETCOPY_accountKey": {
+						"value": "[parameters('DS_PARQUETCOPY_accountKey')]"
+					},
+					"DS_SQLSERVER_TBLKUP_password": {
+						"value": "[parameters('DS_SQLSERVER_TBLKUP_password')]"
+					},
+					"LS_LKUP_MAX_VALUE_password": {
+						"value": "[parameters('LS_LKUP_MAX_VALUE_password')]"
+					},
+					"LS_LOOKUP_MAX_VALUE_password": {
+						"value": "[parameters('LS_LOOKUP_MAX_VALUE_password')]"
+					},
+					"LS_ONEPREM_SQL_password": {
+						"value": "[parameters('LS_ONEPREM_SQL_password')]"
+					},
+					"LS_Parquet_accountKey": {
+						"value": "[parameters('LS_Parquet_accountKey')]"
+					},
+					"LS_SQLSERVERLOOKUPTB_password": {
+						"value": "[parameters('LS_SQLSERVERLOOKUPTB_password')]"
+					},
+					"LS_SQL_COPY_password": {
+						"value": "[parameters('LS_SQL_COPY_password')]"
+					},
+					"LS_copy_Parquet1_accountKey": {
+						"value": "[parameters('LS_copy_Parquet1_accountKey')]"
+					},
+					"SP_UPD_WATERMARK_password": {
+						"value": "[parameters('SP_UPD_WATERMARK_password')]"
+					},
+					"lS_Parent_sqlserver_password": {
+						"value": "[parameters('lS_Parent_sqlserver_password')]"
+					},
+					"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+						"value": "[parameters('integrationRuntime1_properties_typeProperties_linkedInfo_resourceId')]"
+					},
+					"AzureDataLakeStorage2_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorage2_properties_typeProperties_url')]"
+					},
+					"DS_PARQUETCOPY_properties_typeProperties_url": {
+						"value": "[parameters('DS_PARQUETCOPY_properties_typeProperties_url')]"
+					},
+					"DS_SQLSERVER_TBLKUP_properties_typeProperties_server": {
+						"value": "[parameters('DS_SQLSERVER_TBLKUP_properties_typeProperties_server')]"
+					},
+					"DS_SQLSERVER_TBLKUP_properties_typeProperties_database": {
+						"value": "[parameters('DS_SQLSERVER_TBLKUP_properties_typeProperties_database')]"
+					},
+					"DS_SQLSERVER_TBLKUP_properties_typeProperties_userName": {
+						"value": "[parameters('DS_SQLSERVER_TBLKUP_properties_typeProperties_userName')]"
+					},
+					"LS_LKUP_MAX_VALUE_properties_typeProperties_server": {
+						"value": "[parameters('LS_LKUP_MAX_VALUE_properties_typeProperties_server')]"
+					},
+					"LS_LKUP_MAX_VALUE_properties_typeProperties_database": {
+						"value": "[parameters('LS_LKUP_MAX_VALUE_properties_typeProperties_database')]"
+					},
+					"LS_LKUP_MAX_VALUE_properties_typeProperties_userName": {
+						"value": "[parameters('LS_LKUP_MAX_VALUE_properties_typeProperties_userName')]"
+					},
+					"LS_LOOKUP_MAX_VALUE_properties_typeProperties_server": {
+						"value": "[parameters('LS_LOOKUP_MAX_VALUE_properties_typeProperties_server')]"
+					},
+					"LS_LOOKUP_MAX_VALUE_properties_typeProperties_database": {
+						"value": "[parameters('LS_LOOKUP_MAX_VALUE_properties_typeProperties_database')]"
+					},
+					"LS_LOOKUP_MAX_VALUE_properties_typeProperties_userName": {
+						"value": "[parameters('LS_LOOKUP_MAX_VALUE_properties_typeProperties_userName')]"
+					},
+					"LS_ONEPREM_SQL_properties_typeProperties_server": {
+						"value": "[parameters('LS_ONEPREM_SQL_properties_typeProperties_server')]"
+					},
+					"LS_ONEPREM_SQL_properties_typeProperties_database": {
+						"value": "[parameters('LS_ONEPREM_SQL_properties_typeProperties_database')]"
+					},
+					"LS_ONEPREM_SQL_properties_typeProperties_userName": {
+						"value": "[parameters('LS_ONEPREM_SQL_properties_typeProperties_userName')]"
+					},
+					"LS_Parquet_properties_typeProperties_url": {
+						"value": "[parameters('LS_Parquet_properties_typeProperties_url')]"
+					},
+					"LS_SQLSERVERLOOKUPTB_properties_typeProperties_server": {
+						"value": "[parameters('LS_SQLSERVERLOOKUPTB_properties_typeProperties_server')]"
+					},
+					"LS_SQLSERVERLOOKUPTB_properties_typeProperties_database": {
+						"value": "[parameters('LS_SQLSERVERLOOKUPTB_properties_typeProperties_database')]"
+					},
+					"LS_SQLSERVERLOOKUPTB_properties_typeProperties_userName": {
+						"value": "[parameters('LS_SQLSERVERLOOKUPTB_properties_typeProperties_userName')]"
+					},
+					"LS_SQL_COPY_properties_typeProperties_server": {
+						"value": "[parameters('LS_SQL_COPY_properties_typeProperties_server')]"
+					},
+					"LS_SQL_COPY_properties_typeProperties_database": {
+						"value": "[parameters('LS_SQL_COPY_properties_typeProperties_database')]"
+					},
+					"LS_SQL_COPY_properties_typeProperties_userName": {
+						"value": "[parameters('LS_SQL_COPY_properties_typeProperties_userName')]"
+					},
+					"LS_copy_Parquet1_properties_typeProperties_url": {
+						"value": "[parameters('LS_copy_Parquet1_properties_typeProperties_url')]"
+					},
+					"SP_UPD_WATERMARK_properties_typeProperties_server": {
+						"value": "[parameters('SP_UPD_WATERMARK_properties_typeProperties_server')]"
+					},
+					"SP_UPD_WATERMARK_properties_typeProperties_database": {
+						"value": "[parameters('SP_UPD_WATERMARK_properties_typeProperties_database')]"
+					},
+					"SP_UPD_WATERMARK_properties_typeProperties_userName": {
+						"value": "[parameters('SP_UPD_WATERMARK_properties_typeProperties_userName')]"
+					},
+					"lS_Parent_sqlserver_properties_typeProperties_server": {
+						"value": "[parameters('lS_Parent_sqlserver_properties_typeProperties_server')]"
+					},
+					"lS_Parent_sqlserver_properties_typeProperties_database": {
+						"value": "[parameters('lS_Parent_sqlserver_properties_typeProperties_database')]"
+					},
+					"lS_Parent_sqlserver_properties_typeProperties_userName": {
+						"value": "[parameters('lS_Parent_sqlserver_properties_typeProperties_userName')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "adfsedeeproject_ArmTemplate_1",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_1.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'adfsedeeproject_ArmTemplate_0')]"
+			]
+		}
+	]
+}

@@ -1,0 +1,138 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfsedeeproject"
+		},
+		"AzureDataLakeStorage2_accountKey": {
+			"value": ""
+		},
+		"DS_PARQUETCOPY_accountKey": {
+			"value": ""
+		},
+		"DS_SQLSERVER_TBLKUP_password": {
+			"value": ""
+		},
+		"LS_LKUP_MAX_VALUE_password": {
+			"value": ""
+		},
+		"LS_LOOKUP_MAX_VALUE_password": {
+			"value": ""
+		},
+		"LS_ONEPREM_SQL_password": {
+			"value": ""
+		},
+		"LS_Parquet_accountKey": {
+			"value": ""
+		},
+		"LS_SQLSERVERLOOKUPTB_password": {
+			"value": ""
+		},
+		"LS_SQL_COPY_password": {
+			"value": ""
+		},
+		"LS_copy_Parquet1_accountKey": {
+			"value": ""
+		},
+		"SP_UPD_WATERMARK_password": {
+			"value": ""
+		},
+		"lS_Parent_sqlserver_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage2_properties_typeProperties_url": {
+			"value": "https://adlssedeeproject.dfs.core.windows.net/"
+		},
+		"DS_PARQUETCOPY_properties_typeProperties_url": {
+			"value": "https://adlssedeeproject.dfs.core.windows.net/"
+		},
+		"DS_SQLSERVER_TBLKUP_properties_typeProperties_server": {
+			"value": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"DS_SQLSERVER_TBLKUP_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"DS_SQLSERVER_TBLKUP_properties_typeProperties_userName": {
+			"value": "Saratd"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_server": {
+			"value": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"value": "Saratd"
+		},
+		"LS_LOOKUP_MAX_VALUE_properties_typeProperties_server": {
+			"value": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"LS_LOOKUP_MAX_VALUE_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_LOOKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"value": "Saratd"
+		},
+		"LS_ONEPREM_SQL_properties_typeProperties_server": {
+			"value": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"LS_ONEPREM_SQL_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_ONEPREM_SQL_properties_typeProperties_userName": {
+			"value": "Saratd"
+		},
+		"LS_Parquet_properties_typeProperties_url": {
+			"value": "https://adlssedeeproject.dfs.core.windows.net/"
+		},
+		"LS_SQLSERVERLOOKUPTB_properties_typeProperties_server": {
+			"value": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"LS_SQLSERVERLOOKUPTB_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQLSERVERLOOKUPTB_properties_typeProperties_userName": {
+			"value": "Saratd"
+		},
+		"LS_SQL_COPY_properties_typeProperties_server": {
+			"value": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"LS_SQL_COPY_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"LS_SQL_COPY_properties_typeProperties_userName": {
+			"value": "Saratd"
+		},
+		"LS_copy_Parquet1_properties_typeProperties_url": {
+			"value": "https://adlssedeeproject.dfs.core.windows.net/"
+		},
+		"SP_UPD_WATERMARK_properties_typeProperties_server": {
+			"value": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"SP_UPD_WATERMARK_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"SP_UPD_WATERMARK_properties_typeProperties_userName": {
+			"value": "Saratd"
+		},
+		"lS_Parent_sqlserver_properties_typeProperties_server": {
+			"value": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"lS_Parent_sqlserver_properties_typeProperties_database": {
+			"value": "sqlmigration"
+		},
+		"lS_Parent_sqlserver_properties_typeProperties_userName": {
+			"value": "Saratd"
+		},
+		"integrationRuntime1_properties_typeProperties_linkedInfo_resourceId": {
+			"value": "/subscriptions/72127531-5ad1-4c22-a61c-1dec4374096c/resourcegroups/rgissuproject/providers/Microsoft.DataFactory/factories/adfissuproject/integrationruntimes/integrationRuntime1"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
