@@ -1,0 +1,13 @@
+{
+	"name": "SQL_PP",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_SQLSERVERLOOKUPTB",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

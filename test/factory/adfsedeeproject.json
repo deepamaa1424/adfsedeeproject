@@ -1,0 +1,16 @@
+{
+	"name": "adfsedeeproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3c483aec-dae7-46c3-a02a-62c6d76d301e",
+		"tenantId": "4cd73337-1990-4d2b-bd67-1eeed9c08462"
+	}
+}
